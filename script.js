@@ -1,1 +1,5 @@
-//your JS code here. If required.
+const select = document.getElementById("colorSelect");
+const button = document.getElementById("remove");
+button.addEventListener("click", ()=>{
+	select.remove(select.selectedIndex)
+});
